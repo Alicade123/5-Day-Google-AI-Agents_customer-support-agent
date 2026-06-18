@@ -56,6 +56,9 @@ If port 8080 is busy, change `--port 8082` and use that URL instead.
 - Shipping: `How much is standard shipping?`
 - Unrelated: `What is the weather like?`
 
+## Attachment sample
+![image](assets/images/attachment_simple.png)
+
 Edits to `app/agent.py` reload automatically while the playground is running.
 
 ## 5. Run from the command line
